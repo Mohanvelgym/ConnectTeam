@@ -1,0 +1,2 @@
+C:/flutter_project/connecteam/android/app/.cxx/Debug/6cx6b52k/x86/CMakeFiles/edit_cache.dir
+C:/flutter_project/connecteam/android/app/.cxx/Debug/6cx6b52k/x86/CMakeFiles/rebuild_cache.dir
